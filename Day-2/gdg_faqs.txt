@@ -1,0 +1,26 @@
+Is GDG free to join?|Yes — GDG membership and most events are free; some special workshops or conferences may have nominal fees.
+Do I need to be a student to join GDG?|No — GDG is open to everyone (students, professionals, hobbyists). GDSC is for university students.
+What skill level is required to join GDG events?|All levels — GDG runs beginner through advanced events so members can learn at their own pace.
+How do I find my local GDG chapter?|Visit gdg.community.dev, search by city or region, and click "Join this group".
+Can I attend GDG events virtually?|Many chapters offer hybrid or virtual events; check the specific event page for details.
+Do GDG events provide food?|Most in-person events provide snacks and beverages; full-day events like DevFest typically include lunch.
+Will I get certificates for participating?|Yes — certificates may be provided for workshops, study jams, hackathons, and special programs.
+How often should I attend events?|Attend as often as you can; there's no minimum requirement — participate in events that fit your schedule.
+Can I bring a friend to GDG events?|Yes — members are welcome to bring friends; if the event requires RSVP, have them RSVP too.
+I'm not a programmer — can I still join?|Yes — GDG welcomes designers, product managers, entrepreneurs, and anyone interested in technology.
+How do I get more involved with a chapter?|Attend regularly, volunteer at events, speak, help with logistics, contribute to projects, or express interest in organizing.
+What languages should I know for GDG tracks?|Depends on the track: Cloud — Python/Go/Java; Android — Kotlin/Java; Web — JavaScript/TypeScript; ML — Python.
+Do I need a laptop for workshops?|For hands-on workshops and hackathons, yes; for talks and meetups it is usually not required.
+What if I get stuck during a workshop?|Ask mentors and organizers — they are there to help; GDG workshops typically have mentors available.
+Can I work on my own projects during events?|Yes — workshops and hackathons are good places to bring project questions and get help.
+How do I RSVP for events?|RSVP through the chapter's event page on gdg.community.dev; cancel if you can't attend to free space for others.
+Are events recorded?|Many talks and workshops are recorded and posted (e.g., YouTube); check the chapter's resources.
+Can I speak at a GDG event?|Yes — contact organizers with a topic proposal; chapters welcome speakers at all experience levels.
+How long are typical events?|Meetups: 2–3 hours; Workshops: 3–4 hours; Tech Talks: 1.5–2 hours; Hackathons: 24–48 hours; DevFest: full day.
+Will GDG help me get a job?|GDG helps with skills, networking, job boards, resume workshops, and interview prep but does not guarantee job placement.
+Do companies recruit at GDG events?|Yes — many sponsors and partners recruit at GDG events and hiring events are sometimes hosted.
+How do I start a GDG chapter in my city?|Check if one exists, apply at developers.google.com/community/gdg/organizers, demonstrate community need, and follow the organizer onboarding process.
+What is the GDG Code of Conduct?|A harassment-free policy requiring respectful, inclusive behavior; violations can result in warnings, suspension, or bans and should be reported to conduct@gdg.community.dev.
+What are benefits of being an organizer?|Leadership experience, network growth, speaking opportunities, access to Google resources, and recognition.
+Where can I find GDG resources and learning platforms?|Key resources include Google Cloud Skills Boost, Codelabs, Google Developers, Android Developers, Firebase docs, TensorFlow, and chapter newsletters.
+How do I contact GDG for general inquiries or sponsorships?|General: gdg-support@google.com; Sponsors/partnerships: partnerships@gdg-chapter.org; Code of conduct: conduct@gdg.community.dev
